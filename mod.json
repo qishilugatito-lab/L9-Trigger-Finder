@@ -1,0 +1,35 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091"
+  },
+  "id": "l9.trigger-finder",
+  "name": "L9 Trigger Finder",
+  "version": "v1.0.0",
+  "developer": "L9",
+  "description": "Busca triggers por ID en el editor y salta a los objetos que controlan.",
+  "dependencies": {
+    "geode.node-ids": ">=1.20.0"
+  },
+  "settings": {
+    "open-finder": {
+      "type": "keybind",
+      "name": "Abrir Trigger Finder",
+      "description": "Abre el buscador en el editor.",
+      "default": "Ctrl+Shift+F",
+      "category": "editor"
+    }
+  },
+  "tags": [
+    "editor",
+    "utility",
+    "offline"
+  ],
+  "links": {
+    "source": "https://github.com/qishilugatito-lab/L9-Trigger-Finder"
+  },
+  "issues": {
+    "url": "https://github.com/qishilugatito-lab/L9-Trigger-Finder/issues",
+    "info": "Indica la version de Geode, el tipo de ID y los pasos para reproducir el problema."
+  }
+}

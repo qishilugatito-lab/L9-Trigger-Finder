@@ -1,0 +1,10 @@
+/build*/
+/.vs/
+/.vscode/
+*.geode
+*.dll
+*.pdb
+*.lib
+*.obj
+*.exe
+*.log
